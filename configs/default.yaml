@@ -1,0 +1,20 @@
+# Default configuration — Chinese
+language: zh
+embedding_backend: fasttext
+phonetic_backend: panphon
+grapheme_repr:
+  - component_tree
+  - stroke_graph
+split_strategy: random
+metrics:
+  - rsa
+  - mi
+  - knn_overlap
+  - cca
+  - recall_at_k
+permutation:
+  num_shuffles: 1000
+  alpha: 0.05
+  correction_method: bh-fdr
+seed: 42
+log_level: INFO

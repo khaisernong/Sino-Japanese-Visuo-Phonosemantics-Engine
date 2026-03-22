@@ -1,0 +1,4 @@
+# Japanese-specific overrides
+language: ja
+phonetic_backend: kana_mora_features
+split_strategy: script-stratified

@@ -1,0 +1,3 @@
+# Chinese-specific overrides
+language: zh
+split_strategy: radical-stratified
